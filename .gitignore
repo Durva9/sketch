@@ -1,0 +1,27 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Generated outputs (these are per-run artifacts, not source code)
+output/*.gif
+output/*.mp4
+output/*.eps
+output/*.png
+output/paths.json
+output/screenshots/
+output/_reveal_frames/
+
+# Keep the output folder structure but ignore its generated contents
+!output/.gitkeep
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
